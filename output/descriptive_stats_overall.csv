@@ -1,0 +1,12 @@
+"variable","description","n","missing","mean","sd","min","p25","median","p75","max"
+"dlog_real_price","Change in log real mean dwelling price, x100 (quarterly)",360,6,0.65,2.416,-7.034,-0.959,0.514,2.1,9.589
+"nom_rate","Net overseas migration, past 4 qtrs, % of population",354,12,0.872,0.565,-0.802,0.54,0.806,1.153,2.509
+"wpi_growth","Wage price index, year-ended growth, %",366,0,2.762,0.824,1.192,2.15,2.585,3.384,5.139
+"approvals_pc","Dwelling approvals per 1,000 residents (quarter)",354,12,1.843,0.532,0.808,1.455,1.773,2.155,3.568
+"price","Mean dwelling price, $'000 (nominal)",366,0,656.548,238.325,291.1,479.6,593.55,827.05,1348.7
+"cpi","CPI, all groups, capital city (index)",366,0,81.998,10.136,67.96,74.148,78.87,90.982,104.36
+"real_price","Mean dwelling price, $'000 (real, CPI-deflated)",366,0,786.375,219.886,415.086,634.058,742.781,927.659,1431.498
+"nom","Net overseas migration, persons (quarter)",354,12,9956.65,11029.057,-20667,1443.25,7203.5,15825,52442
+"erp","Estimated resident population, persons",354,12,4066283.025,2636229.605,511582,1757508.5,3797163,6473515.25,8670105
+"wpi","Wage price index (index)",366,0,133.273,14.979,108.6,121.35,131.25,143.775,168
+"approvals","Dwelling units approved, quarter",366,0,8000.746,5687.457,414,2969.75,7540,12876.25,22686
