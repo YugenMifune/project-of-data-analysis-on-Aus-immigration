@@ -16,6 +16,14 @@
 #   output/single_regressions.csv        every state x driver x lag model
 #   output/single_regressions_lag1.csv   the 1-quarter-lag models only (compact)
 #   output/single_regressions.png        coefficient chart with 95% intervals
+#   output/single_regressions_lag1_with_without_2026.csv
+#                                        lag-1 models on the main sample
+#                                        (to 2025 Q4) next to the full sample
+#
+# Sample: 2011 Q3 to 2025 Q4. The 2026 quarters are left out because they are
+# incomplete (population, and so nom_rate and approvals_pc, stops at 2026 Q1)
+# and provisional (latest prices are preliminary; ABS revises recent NOM).
+# The with/without file shows how much this choice matters.
 #
 # Standard errors: OLS, plus Newey-West (HAC, 4 lags) because quarterly price
 # growth is autocorrelated, which makes plain OLS standard errors too small.
@@ -32,8 +40,11 @@ suppressPackageStartupMessages({
 
 dir.create("output", showWarnings = FALSE)
 
-panel <- read_csv("data/state_quarter.csv", show_col_types = FALSE) |>
+SAMPLE_END <- as.Date("2025-10-01")   # 2025 Q4
+
+panel_full <- read_csv("data/state_quarter.csv", show_col_types = FALSE) |>
   arrange(state, qtr)
+panel <- panel_full |> filter(qtr <= SAMPLE_END)
 
 drivers <- c(
   nom_rate     = "Net overseas migration (% of population, past year)",
@@ -47,8 +58,8 @@ drivers <- drivers[names(drivers) %in% names(panel)]
 drivers <- drivers[map_lgl(names(drivers), ~ any(!is.na(panel[[.x]])))]
 lags <- 1:4
 
-fit_one <- function(state_name, driver, k) {
-  d <- panel |>
+fit_one <- function(state_name, driver, k, data = panel) {
+  d <- data |>
     filter(state == state_name) |>
     mutate(x = lag(.data[[driver]], k)) |>   # rows are consecutive quarters
     filter(!is.na(dlog_real_price), !is.na(x))
@@ -94,6 +105,21 @@ lag1 <- results |>
             p_nw = round(p_nw, 3), r2 = round(r2, 3), n)
 write_csv(lag1, "output/single_regressions_lag1.csv")
 
+# Robustness: the same lag-1 models on the full sample including 2026 -------
+lag1_full <- expand_grid(state = unique(panel_full$state), driver = names(drivers)) |>
+  pmap_dfr(function(state, driver) fit_one(state, driver, 1, data = panel_full)) |>
+  transmute(state = state_abbr, driver,
+            coef_with_2026 = round(estimate, 3), p_with_2026 = round(p_nw, 3),
+            n_with_2026 = n)
+compare <- lag1 |>
+  transmute(state = as.character(state), driver = as.character(driver),
+            coef_to_2025 = coef, p_to_2025 = p_nw, n_to_2025 = n) |>
+  left_join(lag1_full, by = c("state", "driver")) |>
+  mutate(coef_change = round(coef_to_2025 - coef_with_2026, 3),
+         same_sign = sign(coef_to_2025) == sign(coef_with_2026),
+         sig5_to_2025 = p_to_2025 < 0.05, sig5_with_2026 = p_with_2026 < 0.05)
+write_csv(compare, "output/single_regressions_lag1_with_without_2026.csv")
+
 # Chart: coefficient and 95% interval by lag, one panel per driver ----------
 p <- ggplot(results, aes(x = lag, y = estimate, colour = state_abbr)) +
   geom_hline(yintercept = 0, colour = "grey60") +
@@ -116,6 +142,8 @@ ggsave("output/single_regressions.png", p, width = 9, height = 7, dpi = 150, bg 
 cat("Models fitted:", nrow(results), "\n\n")
 cat("Lag-1 models (coef, Newey-West SE, p, R2, N):\n")
 print(as.data.frame(lag1), row.names = FALSE)
+cat("\nLag-1 models, sample to 2025 Q4 vs including 2026:\n")
+print(as.data.frame(compare), row.names = FALSE)
 cat("\nStrongest lag per state and driver (highest R2):\n")
 results |>
   group_by(driver, state_abbr) |>

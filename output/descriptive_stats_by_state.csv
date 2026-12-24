@@ -1,0 +1,67 @@
+"state","variable","description","n","missing","mean","sd","min","p25","median","p75","max"
+"NSW","dlog_real_price","Change in log real mean dwelling price, x100 (quarterly)",57,1,0.928,2.643,-7.034,-0.95,1.233,2.744,8.784
+"NSW","nom_rate","Net overseas migration, past 4 qtrs, % of population",58,0,1.029,0.498,-0.189,0.881,0.996,1.176,2.228
+"NSW","wpi_growth","Wage price index, year-ended growth, %",58,0,2.652,0.732,1.352,2.122,2.415,3.262,4.275
+"NSW","approvals_pc","Dwelling approvals per 1,000 residents (quarter)",58,0,1.762,0.416,1.032,1.472,1.661,2.152,2.813
+"NSW","price","Mean dwelling price, $'000 (nominal)",58,0,907.371,242.036,535.3,728.875,885.95,1145.275,1328.6
+"NSW","cpi","CPI, all groups, capital city (index)",58,0,81.541,9.091,69.3,74.722,79.635,86.945,100.38
+"NSW","real_price","Mean dwelling price, $'000 (real, CPI-deflated)",58,0,1095.597,187.495,767.226,975.36,1114.814,1265.224,1431.498
+"NSW","nom","Net overseas migration, persons (quarter)",58,0,20440.172,12437.863,-10075,14844,18427,27396.5,52442
+"NSW","erp","Estimated resident population, persons",58,0,7935536.931,402757.661,7239528,7600840.25,7994044.5,8174874.25,8635200
+"NSW","wpi","Wage price index (index)",58,0,130.972,13.406,109.5,120.2,130.05,139.425,158.7
+"NSW","approvals","Dwelling units approved, quarter",58,0,13950.724,3181.504,7517,11913,13533,16621.75,21853
+"VIC","dlog_real_price","Change in log real mean dwelling price, x100 (quarterly)",57,1,0.446,2.196,-5.039,-1.249,0.605,2.056,4.763
+"VIC","nom_rate","Net overseas migration, past 4 qtrs, % of population",58,0,1.147,0.668,-0.802,1.007,1.182,1.396,2.464
+"VIC","wpi_growth","Wage price index, year-ended growth, %",58,0,2.737,0.633,1.192,2.399,2.69,3.319,3.693
+"VIC","approvals_pc","Dwelling approvals per 1,000 residents (quarter)",58,0,2.392,0.381,1.753,2.048,2.405,2.653,3.568
+"VIC","price","Mean dwelling price, $'000 (nominal)",58,0,727.105,155.072,491.7,587.75,720.7,901.05,952.8
+"VIC","cpi","CPI, all groups, capital city (index)",58,0,81.653,9.155,69.62,74.338,79.74,87.78,100.36
+"VIC","real_price","Mean dwelling price, $'000 (real, CPI-deflated)",58,0,881.976,109.692,694.197,790.615,918.934,950.506,1111.924
+"VIC","nom","Net overseas migration, persons (quarter)",58,0,18201.914,13364.284,-20667,12829.75,16703,24736.75,50020
+"VIC","erp","Estimated resident population, persons",58,0,6369138.759,440953.374,5564662,6001984.25,6467335.5,6616285,7116016
+"VIC","wpi","Wage price index (index)",58,0,131.962,14.043,109,120.7,131.1,141.3,159.7
+"VIC","approvals","Dwelling units approved, quarter",58,0,15177.414,2291.55,10955,13506,15054,16757.25,22686
+"QLD","dlog_real_price","Change in log real mean dwelling price, x100 (quarterly)",57,1,0.932,1.991,-4.091,0.012,0.56,1.811,7.036
+"QLD","nom_rate","Net overseas migration, past 4 qtrs, % of population",58,0,0.737,0.433,-0.294,0.534,0.675,1.003,1.686
+"QLD","wpi_growth","Wage price index, year-ended growth, %",58,0,2.732,0.88,1.42,2.02,2.495,3.416,4.822
+"QLD","approvals_pc","Dwelling approvals per 1,000 residents (quarter)",58,0,1.908,0.386,1.341,1.59,1.798,2.141,2.699
+"QLD","price","Mean dwelling price, $'000 (nominal)",58,0,597.466,185.054,422.4,463.175,509.9,755.625,1075.7
+"QLD","cpi","CPI, all groups, capital city (index)",58,0,80.028,9.49,67.96,72.857,77.34,86.722,100.38
+"QLD","real_price","Mean dwelling price, $'000 (real, CPI-deflated)",58,0,731.763,133.019,608.628,635.984,659.279,837.973,1071.628
+"QLD","nom","Net overseas migration, persons (quarter)",58,0,9313.707,6736.343,-6781,5343.75,9486,12413.5,26522
+"QLD","erp","Estimated resident population, persons",58,0,5059742.672,349022.387,4498104,4767752.25,5036988.5,5304048.5,5713326
+"QLD","wpi","Wage price index (index)",58,0,131.6,13.846,110,120.875,130.25,139.85,160.6
+"QLD","approvals","Dwelling units approved, quarter",58,0,9614.534,1820.919,6457,7987,9597,11094,12896
+"SA","dlog_real_price","Change in log real mean dwelling price, x100 (quarterly)",57,1,0.933,1.92,-2.88,-0.458,0.827,2.251,6.191
+"SA","nom_rate","Net overseas migration, past 4 qtrs, % of population",58,0,0.795,0.38,-0.183,0.665,0.728,0.979,1.631
+"SA","wpi_growth","Wage price index, year-ended growth, %",58,0,2.741,0.705,1.417,2.188,2.499,3.363,4.033
+"SA","approvals_pc","Dwelling approvals per 1,000 residents (quarter)",58,0,1.685,0.242,1.117,1.528,1.713,1.835,2.429
+"SA","price","Mean dwelling price, $'000 (nominal)",58,0,527.202,160.897,375.5,413.125,452.7,648.4,938.5
+"SA","cpi","CPI, all groups, capital city (index)",58,0,80.648,9.404,69.11,73.632,77.985,86.265,100.43
+"SA","real_price","Mean dwelling price, $'000 (real, CPI-deflated)",58,0,641.12,113.942,531.785,561.794,581.269,731.595,934.482
+"SA","nom","Net overseas migration, persons (quarter)",58,0,3539.138,2254.535,-1287,2270.25,3153,4862,9708
+"SA","erp","Estimated resident population, persons",58,0,1764443.759,79681.777,1643402,1698991.75,1753782,1823315.75,1910780
+"SA","wpi","Wage price index (index)",58,0,131.605,13.853,108.6,120.95,130.7,140.15,159.6
+"SA","approvals","Dwelling units approved, quarter",58,0,2979.966,492.629,1851,2674.75,2938.5,3282,4369
+"WA","dlog_real_price","Change in log real mean dwelling price, x100 (quarterly)",57,1,0.547,2.393,-3.247,-1.216,0.185,1.844,8.602
+"WA","nom_rate","Net overseas migration, past 4 qtrs, % of population",58,0,1.053,0.75,-0.202,0.479,0.777,1.712,2.509
+"WA","wpi_growth","Wage price index, year-ended growth, %",58,0,2.667,1.158,1.199,1.585,2.17,3.711,4.784
+"WA","approvals_pc","Dwelling approvals per 1,000 residents (quarter)",58,0,2.048,0.642,1.15,1.512,1.933,2.508,3.461
+"WA","price","Mean dwelling price, $'000 (nominal)",58,0,607.747,125.582,499.1,524.85,566.65,628.4,1031.1
+"WA","cpi","CPI, all groups, capital city (index)",58,0,80.562,8.806,69.46,74.78,77.345,86.735,99.89
+"WA","real_price","Mean dwelling price, $'000 (real, CPI-deflated)",58,0,749.556,82.712,633.228,691.836,733.599,785.965,1032.235
+"WA","nom","Net overseas migration, persons (quarter)",58,0,6945.121,5667.252,-2317,2300,6466,11556.5,20995
+"WA","erp","Estimated resident population, persons",58,0,2678468.897,191347.315,2369612,2537621,2632262.5,2790055.75,3075864
+"WA","wpi","Wage price index (index)",58,0,131.71,12.63,110.2,122.8,129.9,138.425,159.6
+"WA","approvals","Dwelling units approved, quarter",58,0,5427.776,1544.123,3326,3983.25,5253.5,6396,8751
+"TAS","dlog_real_price","Change in log real mean dwelling price, x100 (quarterly)",57,1,0.887,2.7,-3.686,-0.876,0.57,2.081,9.589
+"TAS","nom_rate","Net overseas migration, past 4 qtrs, % of population",58,0,0.461,0.219,-0.057,0.311,0.454,0.603,0.852
+"TAS","wpi_growth","Wage price index, year-ended growth, %",58,0,2.855,0.786,1.486,2.28,2.536,3.265,5.139
+"TAS","approvals_pc","Dwelling approvals per 1,000 residents (quarter)",58,0,1.268,0.274,0.808,1.035,1.243,1.452,2.114
+"TAS","price","Mean dwelling price, $'000 (nominal)",58,0,461.483,155.432,291.1,314.825,411.1,660.05,731
+"TAS","cpi","CPI, all groups, capital city (index)",58,0,81.143,9.56,69.65,73.247,78.67,88.57,100.65
+"TAS","real_price","Mean dwelling price, $'000 (real, CPI-deflated)",58,0,555.63,125.698,415.086,436.479,522.574,690.523,803.034
+"TAS","nom","Net overseas migration, persons (quarter)",58,0,642.034,431.34,-283,312,576.5,919.75,1773
+"TAS","erp","Estimated resident population, persons",58,0,542783.724,26288.932,511582,514888.25,541584,572071,579085
+"TAS","wpi","Wage price index (index)",58,0,132.66,15.036,110,120.45,131.05,142.175,163.3
+"TAS","approvals","Dwelling units approved, quarter",58,0,690.534,164.101,414,570.25,665.5,790.5,1194
