@@ -1,7 +1,7 @@
 # 03_descriptive_stats.R --------------------------------------------------------
 #
-# Descriptive statistics for every numeric variable in data/state_quarter.csv,
-# for all six states pooled and for each state separately.
+# Descriptive statistics for every numeric variable in data/state_quarter.csv
+# (2011 Q3 to 2025 Q4), for all six states pooled and for each state separately.
 # Base R only, so it runs without installing packages. From the repo root:
 #
 #   Rscript R/03_descriptive_stats.R
@@ -12,7 +12,11 @@
 #
 # Statistics: n (non-missing), missing, mean, sd, min, p25, median, p75, max.
 
+# Sample: 2011 Q3 to 2025 Q4, the same as R/02. The 2026 quarters are left
+# out because they are incomplete and provisional.
+SAMPLE_END <- "2025-10-01"   # 2025 Q4
 dat <- read.csv("data/state_quarter.csv", stringsAsFactors = FALSE)
+dat <- dat[dat$qtr <= SAMPLE_END, ]
 dir.create("output", showWarnings = FALSE)
 
 # Variables in the order they matter for the analysis: outcome, drivers,
